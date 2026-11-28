@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><meta name="build" content="b0337"><title>End | Minecraft Server</title>
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><meta name="build" content="b0338"><title>End | Minecraft Server</title>
 <meta name="description" content="End: BoxPvP, SMP, FFA and Wild Kit on Minecraft Java. IP end.hostivo.vip">
 <style>
 :root{--r:#e11d2e;--r2:#ff4d5e;--bg:#060608;--card:#101014;--line:#26181b}
@@ -126,10 +126,11 @@ const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 document.querySelectorAll('.card').forEach(c=>c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)+'px');c.style.setProperty('--y',(e.clientY-r.top)+'px')}));
 </script><script>
-/* Freshness check: if the live page has a newer build stamp, reload once with a cache-busting URL. */
+/* Freshness check: if the live page has a newer build stamp, reload once with a cache-busting URL. Loop-safe. */
 (function(){try{var me=document.querySelector('meta[name=build]').content;
+if(/[?&]v=/.test(location.search))return;
 fetch(location.pathname+'?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){
-var m=t.match(/<meta name="build" content="b0337"/);
-if(m&&m[1]!==me&&sessionStorage.getItem('endBuild')!==m[1]){sessionStorage.setItem('endBuild',m[1]);location.replace(location.pathname+'?v='+m[1]+location.hash)}
+var m=t.match(/<meta name="build" content="([^"]+)"/);
+if(m&&m[1]&&m[1]!==me&&sessionStorage.getItem('endBuild')!==m[1]){sessionStorage.setItem('endBuild',m[1]);location.replace(location.pathname+'?v='+encodeURIComponent(m[1])+location.hash)}
 }).catch(function(){})}catch(e){}})();
 </script></body></html>
