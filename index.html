@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><meta name="build" content="b0338"><title>End | Minecraft Server</title>
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0"><meta name="build" content="b0339"><title>End | Minecraft Server</title>
 <meta name="description" content="End: BoxPvP, SMP, FFA and Wild Kit on Minecraft Java. IP end.hostivo.vip">
 <style>
 :root{--r:#e11d2e;--r2:#ff4d5e;--bg:#060608;--card:#101014;--line:#26181b}
@@ -66,8 +66,24 @@ section{content-visibility:auto;contain-intrinsic-size:auto 700px}
 @media(max-width:700px){.wrap{padding:0 16px}nav .wrap{height:60px}.login{display:none}.hero{padding:80px 0 60px}.sub{font-size:16px}.ip{font-size:16px;padding:12px 12px 12px 18px}section{padding:56px 0}.card{padding:24px}.cta{padding:50px 16px}.lang{margin-left:8px}.btn.nb{margin-left:8px;padding:8px 14px}[dir=rtl] .lang,[dir=rtl] .btn.nb{margin-left:0;margin-right:8px}}
 [dir=rtl] .stat{border-right:0;border-left:1px solid var(--line)}[dir=rtl] .stat:last-child{border:0}html,body{overflow-x:clip;max-width:100%}
 @media(max-width:700px){h1{font-size:clamp(52px,19vw,90px);letter-spacing:.08em;padding-left:.08em}nav .wrap{gap:8px}.logo{font-size:18px;letter-spacing:3px;gap:8px;white-space:nowrap}.lang,.btn.nb{white-space:nowrap}.pill{font-size:12px;padding:6px 12px}.sub,.lead{overflow-wrap:anywhere}.vers{gap:6px}.vb{padding:8px 12px}.ip{max-width:100%}.hero:before{width:420px;height:420px}.stats .stat b{font-size:22px}.stat span{font-size:11px}}
+
+/* resources */
+.rtabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 30px}
+.rtab{background:#101014;color:#c9c9d1;border:1px solid var(--line);border-radius:99px;padding:9px 20px;font:700 14px inherit;cursor:pointer;transition:.2s}
+.rtab:hover{border-color:var(--r2);color:#fff}.rtab.on{background:linear-gradient(135deg,var(--r2),var(--r));border-color:transparent;color:#fff;box-shadow:0 6px 20px #e11d2e55}
+.rtab small{opacity:.7;margin-left:6px;font-weight:600}[dir=rtl] .rtab small{margin-left:0;margin-right:6px}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.ritem{padding:0}.ritem .th{aspect-ratio:16/9;background:linear-gradient(135deg,#2a0b10,#0c0c0f);display:grid;place-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.ritem .th img{width:100%;height:100%;object-fit:cover;display:block}.ritem .th b{font-size:40px;color:#e11d2e88;letter-spacing:4px}
+.ritem .bd{padding:20px 22px 22px}.ritem h3{font-size:18px}.ritem .meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}
+.ritem .meta span{font-size:12px;font-weight:700;color:#ff8a95;background:#e11d2e1a;border:1px solid #e11d2e55;border-radius:99px;padding:3px 10px}
+.ritem.hl{border-color:var(--r2);box-shadow:0 0 0 2px #e11d2e88,0 14px 44px #e11d2e50}
+.rempty{text-align:center;padding:50px 20px;border:1px dashed #e11d2e66;border-radius:18px;background:#e11d2e0d;color:#b4b4bc}
+.rempty b{display:block;font-size:20px;color:#fff;margin-bottom:6px}
+.rnote{text-align:center;color:#8d8d96;font-size:13px;margin-top:22px}
+[dir=rtl] .rtabs{direction:rtl}.ritem .meta span{unicode-bidi:plaintext}
 </style></head><body>
-<div id="bar"></div><nav><div class="wrap"><div class="logo"><i>E</i>END</div><div><a class="l" href="#modes">Modes</a><a class="l" href="#clans">Clans</a><a class="l" href="#download">Download</a><a class="l" href="#staff">Staff</a><a class="l" href="#faq">FAQ</a><button class="lang" id="lang" aria-label="Language">عربي</button><span class="login" title="Coming soon">Login (soon)</span><a class="btn nb" href="https://discord.gg/n46zmmQnV6">Discord</a></div></div></nav>
+<div id="bar"></div><nav><div class="wrap"><div class="logo"><i>E</i>END</div><div><a class="l" href="#modes">Modes</a><a class="l" href="#clans">Clans</a><a class="l" href="#download">Download</a><a class="l" href="#resources" id="nav-res">Resources</a><a class="l" href="#staff">Staff</a><a class="l" href="#faq">FAQ</a><button class="lang" id="lang" aria-label="Language">عربي</button><span class="login" title="Coming soon">Login (soon)</span><a class="btn nb" href="https://discord.gg/n46zmmQnV6">Discord</a></div></div></nav>
 <div class="wrap">
 <div class="hero"><div class="pill"><b></b>Minecraft Java Edition</div><h1>END</h1>
 <p class="sub">BoxPvP, SMP, FFA and Wild Kit in one server. Mine, fight, climb the ranks.</p>
@@ -86,6 +102,7 @@ section{content-visibility:auto;contain-intrinsic-size:auto 700px}
 <section id="download"><div class="eyebrow">GET READY</div><h2>Download</h2><p class="lead">Our own client and launcher are in the works.</p><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
 <div class="card rv"><span class="badge b-soon">BETA</span><h3>End Client</h3><p>Fabric mod made for End. A clean menu with search, themes with a colour picker, a key binds screen, a HUD editor, your own toggle key for any module, 10 named skins and animated capes, Auto GG, Auto Command, Smooth, Open Mode and End Max performance levels, a passive Anti-Cheat Check (estimate only), all drawn by us. Under testing.</p><div class="vers"><small>Download by version</small><a class="vb" data-v="1.21.11" href="#">1.21.11</a><a class="vb" data-v="1.21.10" href="#">1.21.10</a><a class="vb" data-v="1.21.9" href="#">1.21.9</a><a class="vb" data-v="1.21.8" href="#">1.21.8</a><a class="vb" data-v="1.21.7" href="#">1.21.7</a><a class="vb" data-v="1.21.6" href="#">1.21.6</a><a class="vb" data-v="1.21.5" href="#">1.21.5</a><a class="vb" data-v="1.21.4" href="#">1.21.4</a><a class="vb" data-v="1.21.3" href="#">1.21.3</a><a class="vb" data-v="1.21.2" href="#">1.21.2</a><a class="vb" data-v="1.21.1" href="#">1.21.1</a><a class="vb" data-v="1.21" href="#">1.21</a><a class="vb" data-v="26.1" href="#">26.1</a><a class="vb" data-v="26.1.1" href="#">26.1.1</a><a class="vb" data-v="26.1.2" href="#">26.1.2</a><a class="vb" data-v="26.2" href="#">26.2</a><a class="vb" data-v="26.3" href="#">26.3</a><em>Under testing. Use at your own risk and report issues on Discord.</em></div><br></div>
 <div class="card rv"><span class="badge b-soon">COMING SOON</span><h3>End Launcher</h3><p>A PC launcher with the client built in. Same versions as the client.</p><br><span class="btn dis" id="dl-launcher">Coming Soon</span></div></div></section>
+<section id="resources"><div class="eyebrow" id="r-eye"></div><h2 id="r-h"></h2><p class="lead" id="r-lead"></p><div class="rtabs" id="r-tabs" role="tablist"></div><div class="rgrid" id="r-grid"></div><p class="rnote" id="r-note"></p></section>
 <section id="staff"><div class="eyebrow">JOIN THE TEAM</div><h2>Staff</h2><p class="lead">We look for programmers, Discord admins and Minecraft admins.</p><div class="grid">
 <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/></svg></div><h3>Programmers</h3><p>Help build plugins and tools.</p></div>
 <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.5 7.2L3 21l1.8-6A8 8 0 1 1 21 12z"/></svg></div><h3>Discord Admins</h3><p>Keep the community active and safe.</p></div>
@@ -125,6 +142,39 @@ document.querySelectorAll('.vb').forEach(a=>{const u=CLIENT_DL[a.dataset.v];if(u
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 document.querySelectorAll('.card').forEach(c=>c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)+'px');c.style.setProperty('--y',(e.clientY-r.top)+'px')}));
+</script><script>
+/* Resources catalog. Add items here. url = direct release asset URL (github.com/elbhiryomar688-lab/end-resources/releases/download/TAG/FILE).
+   cat: setups|plugins|maps|scripts|models|configs. Fields: id,cat,name,name_ar,desc,desc_ar,img(optional),size,mc(optional),ver(optional),url */
+const RES_CATALOG=[];
+(function(){
+var CATS=[["all","All","الكل"],["setups","Setups","سيتابات"],["plugins","Plugins","بلجنز"],["maps","Maps","خرائط"],["scripts","Scripts","سكريبتات"],["models","Models","موديلات"],["configs","Configs","كونفجات"]];
+var T={eye:["FREE RESOURCES","موارد مجانية"],h:["Resources","الموارد"],lead:["Free community setups, plugins, maps, scripts, models and configs. Pick a category and download.","سيتابات وبلجنز وخرائط وسكريبتات وموديلات وكونفجات مجانية للمجتمع. اختار القسم ونزّل."],
+dl:["Download","تحميل"],emptyT:["First drops are coming soon","أول الملفات قريبًا"],emptyD:["We are preparing the first resources. Join our Discord to be notified.","بنجهّز أول الملفات. ادخل الديسكورد عشان يوصلك الإشعار."],emptyC:["Nothing in this category yet.","لسه مفيش ملفات في القسم ده."],note:["Files are hosted on GitHub Releases. Download starts directly.","الملفات على GitHub Releases والتحميل بيبدأ مباشرة."],nav:["Resources","الموارد"]};
+var cur='all',ar=function(){return document.documentElement.lang==='ar'};
+function t(k){return T[k][ar()?1:0]}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function render(){
+document.getElementById('r-eye').textContent=t('eye');document.getElementById('r-h').textContent=t('h');document.getElementById('r-lead').textContent=t('lead');document.getElementById('r-note').textContent=t('note');
+var nv=document.getElementById('nav-res');if(nv)nv.textContent=t('nav');
+var tabs=document.getElementById('r-tabs');tabs.textContent='';
+CATS.forEach(function(c){var n=c[0]==='all'?RES_CATALOG.length:RES_CATALOG.filter(function(i){return i.cat===c[0]}).length;
+var b=el('button','rtab'+(cur===c[0]?' on':''),c[ar()?2:1]);b.setAttribute('role','tab');b.setAttribute('aria-selected',cur===c[0]);b.appendChild(el('small',null,String(n)));b.onclick=function(){cur=c[0];render()};tabs.appendChild(b)});
+var g=document.getElementById('r-grid');g.textContent='';
+var items=RES_CATALOG.filter(function(i){return cur==='all'||i.cat===cur});
+if(!items.length){var e=el('div','rempty');if(!RES_CATALOG.length){e.appendChild(el('b',null,t('emptyT')));e.appendChild(el('span',null,t('emptyD')))}else e.appendChild(el('span',null,t('emptyC')));g.style.display='block';g.appendChild(e);return}
+g.style.display='';
+items.forEach(function(i){var c=el('div','card ritem in');c.id='r-'+i.id;var th=el('div','th');
+if(i.img){var im=el('img');im.src=i.img;im.alt=i.name;im.loading='lazy';th.appendChild(im)}else th.appendChild(el('b',null,'END'));c.appendChild(th);
+var bd=el('div','bd');bd.appendChild(el('h3',null,(ar()&&i.name_ar)||i.name));var m=el('div','meta');
+var cn=CATS.filter(function(x){return x[0]===i.cat})[0];if(cn)m.appendChild(el('span',null,cn[ar()?2:1]));
+if(i.size)m.appendChild(el('span',null,i.size));if(i.mc)m.appendChild(el('span',null,'MC '+i.mc));if(i.ver)m.appendChild(el('span',null,i.ver));bd.appendChild(m);
+bd.appendChild(el('p',null,(ar()&&i.desc_ar)||i.desc));
+var a=el('a','btn',t('dl'));a.style.marginLeft='0';a.style.marginTop='16px';a.href=i.url;a.setAttribute('download','');a.rel='noopener';bd.appendChild(a);c.appendChild(bd);g.appendChild(c)});
+}
+function hash(){var h=location.hash;if(h.indexOf('#r-')!==0)return;var id=h.slice(1),it=RES_CATALOG.filter(function(i){return 'r-'+i.id===id})[0];if(!it)return;cur=it.cat;render();var e=document.getElementById(id);if(e){e.classList.add('hl');e.scrollIntoView({block:'center'})}}
+new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+render();hash();addEventListener('hashchange',hash);
+})();
 </script><script>
 /* Freshness check: if the live page has a newer build stamp, reload once with a cache-busting URL. Loop-safe. */
 (function(){try{var me=document.querySelector('meta[name=build]').content;
